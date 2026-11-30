@@ -64,3 +64,7 @@ To re-run the evaluations themselves, download the models and datasets (`python3
 ## Limits
 
 One hardware setup, models of at most 0.5B parameters, four multiple-choice benchmarks and one fixed split seed; bfloat16 shifts accuracy by up to 0.7 pp, comparable to the differences studied. See each paper's Discussion and Limitations.
+
+## Intellectual property
+
+This project is the intellectual property of **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). Mangaba AI is being incorporated in Brazil; until then, ownership is held by its founder, Dheiver Santos, and will be fully assigned to the company. Code under the [MIT License](LICENSE); the preprints follow the licence stated on each Zenodo record.
